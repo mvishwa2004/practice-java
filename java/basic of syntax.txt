@@ -1,0 +1,28 @@
+basic of syntax
+
+
+1) data types-integer,Boolean,float,char,primitives,non prmitives
+2)variable crate
+3 conditions-if,if else
+4)functions
+5)loop-for loop,while loop
+6)expection hndling-ceckd exception,uncheced exception,error
+7)dsa-liked list,arrys,stack,queus
+8)oops-abstraction,encapstion,inharitance,polymorhism
+9)acess mofication-public,private,protected
+10)pcakages
+11)file reader and fie witer
+12)reieve api call an fire api call
+13)collections
+14)serializtion
+15)networking and sockets
+16)generics
+17)stereams
+18)garbage collection
+19)threads
+20)build tools-maven,gradle,ant
+21)web framewrks
+22)orm-objc relational mapping
+23)logging
+24)jdbc
+25)testing-unit testing,junit,test ng,intergation testing
